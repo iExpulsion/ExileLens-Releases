@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Docs
+    url: https://iexpulsion.github.io/ExileLens/docs.html
+    about: How each feature works, hotkeys, screen sizes and the FAQ.

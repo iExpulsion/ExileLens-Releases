@@ -1,0 +1,52 @@
+name: Screen Size
+description: Markers, the Character panel read or Trial routes are off at your screen size or shape.
+labels: [Screen Size]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ExileLens Version
+      description: Shown at the top of the tray menu and in Settings > About.
+      placeholder: 0.3.0
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Game Size
+      description: Your game's resolution and monitor shape.
+      placeholder: 3440 × 1440, ultrawide
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Display Mode
+      description: ExileLens needs Windowed Fullscreen (Options > Graphics).
+      options:
+        - Windowed Fullscreen
+        - Windowed
+        - Fullscreen
+    validations:
+      required: true
+  - type: checkboxes
+    id: off
+    attributes:
+      label: What's Off
+      options:
+        - label: Bag, stash or shop markers
+        - label: Character panel read
+        - label: Trial of the Sekhemas routes
+        - label: Popup position
+  - type: textarea
+    id: picture
+    attributes:
+      label: Check Screen Picture
+      description: Open the panels you use, then Settings > Check Screen > Save. Open Folder shows where it went; drag the picture here. Try Search for Panels too and say whether it fixed the outlines.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything Else
+      description: Windows display scaling, HDR, more than one monitor, or anything that seems related.

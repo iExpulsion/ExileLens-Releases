@@ -1,0 +1,62 @@
+name: Bug Report
+description: Something ExileLens gets wrong, such as a wrong verdict, a misplaced marker, a Build Lab or Generate failure, or a crash.
+labels: [Bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ExileLens Version
+      description: Shown at the top of the tray menu and in Settings > About.
+      placeholder: 0.3.0
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Feature
+      options:
+        - Item Check (F2 Popup)
+        - Markers (F3 Quick Check)
+        - Equipped Gear
+        - Character Panel Read
+        - Trial of the Sekhemas Routes
+        - Gear Weights
+        - Build Lab
+        - Generate
+        - Hotkeys
+        - Settings, Tray or Startup
+        - Something Else
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Game Size
+      description: Your game's resolution, and whether it runs in Windowed Fullscreen (Options > Graphics).
+      placeholder: 1920 × 1080, Windowed Fullscreen
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What Happened
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: item
+    attributes:
+      label: Item Text
+      description: For a wrong verdict, hover the item in game, press Ctrl+C and paste it here.
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: In the ExileLens window, Settings > Settings Folder > Open Folder, then paste the end of `exilelens.log` or drag the file here.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here. For markers, outlines or the Character panel, a saved Check Screen picture helps most.
