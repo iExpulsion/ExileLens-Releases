@@ -29,8 +29,8 @@ in memory only.
 
 ## Reporting a Problem
 
-Open an [issue](../../issues/new) with what you did, what you expected and what happened. The log helps: tray icon >
-Open Settings Folder > `exilelens.log`.
+Open an [issue](../../issues/new) with what you did, what you expected and what happened. The log helps: in the
+ExileLens window, Settings > Settings Folder > Open Folder > `exilelens.log`.
 
 ## License
 
