@@ -36,6 +36,10 @@ in memory only.
 Open an [issue](../../issues/new) with what you did, what you expected and what happened. The log helps: in the
 ExileLens window, Settings > Settings Folder > Open Folder > `exilelens.log`.
 
+## Support
+
+ExileLens is free. If it saves you time, you can [sponsor its development](https://github.com/sponsors/iExpulsion).
+
 ## License
 
 Free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Build Lab uses
