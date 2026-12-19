@@ -1,6 +1,8 @@
 # ExileLens
 
-![ExileLens: hover an item, press F2, know what to do with it](docs/images/promo.svg)
+[![ExileLens: hover an item, press F2, know what to do with it](docs/images/promo.svg)](https://iexpulsion.github.io/ExileLens/)
+
+**[The ExileLens website](https://iexpulsion.github.io/ExileLens/)** has the full guide, screenshots and the changelog.
 
 **Beta:** things may break or read wrong. Please report what you find in [Issues](../../issues).
 
