@@ -1,5 +1,7 @@
 # ExileLens
 
+![ExileLens: hover an item, press F2, know what to do with it](docs/images/promo.svg)
+
 **Beta:** things may break or read wrong. Please report what you find in [Issues](../../issues).
 
 An overlay for Path of Exile 2. Hover an item, press **F2**, and a small popup beside the cursor says what to do with
